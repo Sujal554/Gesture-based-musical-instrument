@@ -120,6 +120,7 @@ def interpret_gesture(finger_states, hand_label):
         return None
     gesture = prefix + "_".join(fingers) + "_DOWN"
     if len(fingers) == 5:
+        
         gesture = prefix + "ALL_DOWN"
     return gesture
 
